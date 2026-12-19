@@ -26,7 +26,7 @@
 #define Gameplus    8
 
 &mt {
-    quick-tap-ms = <100>;
+    quick-tap-ms = <150>;
     global-quick-tap;
     flavor = "tap-preferred";
     tapping-term-ms = <170>;
@@ -35,7 +35,7 @@
 &lt {
     tapping-term-ms = <240>;
     flavor = "hold-preferred";
-    quick-tap-ms = <150>;
+    quick-tap-ms = <175>;
 };
 
 / {
@@ -45,8 +45,8 @@
             label = "HOMEROW_MODS";
             #binding-cells = <2>;
             flavor = "tap-preferred";
-            tapping-term-ms = <200>;
-            quick-tap-ms = <125>;
+            tapping-term-ms = <240>;
+            quick-tap-ms = <175>;
             global-quick-tap;
             bindings = <&kp>, <&kp>;
         };
@@ -92,7 +92,7 @@
             bindings = <
             &trans     &trans   &trans         &trans        &kp DE_LBRC            &kp DE_RBRC  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9   &kp KP_MULTIPLY
             &kp RGUI   &kp RALT &kp RCTRL      &kp RSHIFT    &kp DE_LPAR            &kp DE_RPAR  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6   &kp KP_DIVIDE
-&trans      &trans     &trans   &kp DE_COMMA   &kp DE_DOT    &kp DE_LBKT            &kp DE_RBKT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3   &kp KP_MINUS     &kp KP_PLUS
+&trans      &trans     &trans   &kp DE_COMMA   &kp DE_DOT    &kp DE_LBKT            &kp DE_RBKT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3   &kp KP_PLUS     &kp KP_MINUS
                                            &trans    &trans     &trans              &kp KP_EQUAL &kp NUMBER_0  &kp KP_EQUAL
             >;
         };
